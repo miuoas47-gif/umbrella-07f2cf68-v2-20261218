@@ -1,7 +1,8 @@
 # Witness Protection in a Taxi
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%20Funniest%20One--Line%20Excuse-blue)](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![GitHub repository](https://img.shields.io/badge/GitHub-umbrella--07f2cf68--v2--20261218-black)](https://github.com/miuoas47-gif/umbrella-07f2cf68-v2-20261218)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/miuoas47-gif/umbrella-07f2cf68-v2-20261218/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/miuoas47-gif/umbrella-07f2cf68-v2-20261218/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
 An entry for the make.fun competition
 [The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain](https://make.fun/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
